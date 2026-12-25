@@ -18,6 +18,20 @@ Overall attrition is **16.1%** (237 of 1,470 employees).
 
 These are associations in the data, not proof that any factor causes people to leave.
 
+## Screenshots
+
+### Overview
+
+![Overview page](assets/overview.png)
+
+### Employee demographics
+
+![Employee demographics page](assets/demographics.png)
+
+### Why people leave
+
+![Why people leave page](assets/why-people-leave.png)
+
 ## Report pages
 
 1. **Overview**: headcount, leavers, average age, monthly income and tenure, and attrition by department and age.
