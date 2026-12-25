@@ -1,0 +1,27 @@
+// Paste each one into Power BI Desktop: measures via "New measure", columns via "New column".
+
+// Measures
+Leavers = CALCULATE([TotalEmployees], HR_Employee_Attrition[Attrition] = "Yes")
+
+Attrition Rate = DIVIDE([Leavers], [TotalEmployees], 0)   // format as percentage
+
+// Calculated columns
+Age Band =
+SWITCH(
+    TRUE(),
+    HR_Employee_Attrition[Age] < 25, "18-24",
+    HR_Employee_Attrition[Age] < 35, "25-34",
+    HR_Employee_Attrition[Age] < 45, "35-44",
+    HR_Employee_Attrition[Age] < 55, "45-54",
+    "55+"
+)
+
+Education Level =
+SWITCH(
+    HR_Employee_Attrition[Education],
+    1, "Below College",
+    2, "College",
+    3, "Bachelor",
+    4, "Master",
+    5, "Doctor"
+)
